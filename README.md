@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Keanne Barraca</h1>
+<h1>Hi! I'm Keanne Barraca</h1>
 
 [![GitHub followers](https://img.shields.io/github/followers/wrkean?style=flat-square&logo=github&label=followers&color=58a6ff)](https://github.com/wrkean?tab=followers)
 [![GitHub stars](https://img.shields.io/github/stars/wrkean?style=flat-square&logo=github&label=stars&color=7ee787)](https://github.com/wrkean)
@@ -12,9 +12,8 @@
 I build things end to end: terminal tools in Rust, web apps with PHP and
 JavaScript, and the occasional programming language for fun.
 
-- 🐧 Fedora daily driver, with [niri](https://github.com/YaLTeR/niri) as the
-  window manager
-- ⌨️ Neovim and a terminal-first workflow
+- 🐧 I love Linux: I daily drive **Fedora**, with **niri** as my window manager
+- ⌨️ I mainly use **Neovim** for coding, with a terminal-first workflow
 
 ## Stats
 
