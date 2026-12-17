@@ -9,11 +9,9 @@
 
 ## About
 
-I build things end to end: terminal tools in Rust, web apps with PHP and
-JavaScript, and the occasional programming language for fun.
-
-- 🐧 I love Linux: I daily drive **Fedora**, with **niri** as my window manager
-- ⌨️ I mainly use **Neovim** for coding, with a terminal-first workflow
+- I program and build things end to end. Rust is my absolute favorite programming language, followed closely by Python.
+- I love Linux: I daily drive **Fedora**, with [niri](https://github.com/niri-wm/niri) as my window manager.
+- I mainly use [Neovim](https://neovim.io/) for coding, with a terminal-first workflow
 
 ## Stats
 
