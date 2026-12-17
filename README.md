@@ -12,30 +12,9 @@
 I build things end to end: terminal tools in Rust, web apps with PHP and
 JavaScript, and the occasional programming language for fun.
 
-- 🔭 Currently building **[dlm](https://github.com/wrkean/dlm)**, a terminal
-  download manager in Rust
-- 🌱 Designing little languages: **[Tol](https://github.com/wrkean/tol-rewrite)**
-  and **[SMPL](https://github.com/wrkean/SMPL)**
-- 🐧 Linux daily driver (NixOS), Neovim, and a terminal-first workflow
-
-## Tech
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=rust,php,js,kotlin,cpp,python,lua,shell,nix,linux,neovim,git" alt="Rust, PHP, JavaScript, Kotlin, C++, Python, Lua, Shell, Nix, Linux, Neovim and Git" />
-
-</div>
-
-## Selected work
-
-| Project | What it is |
-| --- | --- |
-| [dlm](https://github.com/wrkean/dlm) | Terminal download manager: segmented, resumable HTTP(S) downloads, a persistent queue and a TUI. |
-| [REPLy](https://github.com/wrkean/REPLy) | Social app for developers where code snippets run right in the feed and DMs. |
-| [tol-rewrite](https://github.com/wrkean/tol-rewrite) | Tol: a dynamic, strongly-typed programming language with a Filipino-inspired syntax. |
-| [chip8-emu-web](https://github.com/wrkean/chip8-emu-web) | A CHIP-8 emulator that runs in the browser. |
-| [image-sort-visualizer](https://github.com/wrkean/image-sort-visualizer) | Visualizes sorting the shuffled cells of an image back into the original picture. |
-| [dotfiles](https://github.com/wrkean/dotfiles) | My Linux desktop configuration. |
+- 🐧 Fedora daily driver, with [niri](https://github.com/YaLTeR/niri) as the
+  window manager
+- ⌨️ Neovim and a terminal-first workflow
 
 ## Stats
 
