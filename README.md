@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Keanne Barraca" width="100%" />
+<h1>Keanne Barraca</h1>
 
 [![GitHub followers](https://img.shields.io/github/followers/wrkean?style=flat-square&logo=github&label=followers&color=58a6ff)](https://github.com/wrkean?tab=followers)
 [![GitHub stars](https://img.shields.io/github/stars/wrkean?style=flat-square&logo=github&label=stars&color=7ee787)](https://github.com/wrkean)
