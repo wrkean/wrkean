@@ -9,7 +9,7 @@
 
 ## About
 
-- I program and build things end to end. Rust is my absolute favorite programming language, followed closely by Python.
+- I program and build things end to end. [Rust](https://rust-lang.org) is my absolute most favorite programming language, followed closely by [Python](https://www.python.org).
 - I love Linux: I daily drive **Fedora**, with [niri](https://github.com/niri-wm/niri) as my window manager.
 - I mainly use [Neovim](https://neovim.io/) for coding, with a terminal-first workflow
 
